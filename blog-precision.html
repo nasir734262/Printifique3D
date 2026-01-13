@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dimensional Accuracy in FDM: Tolerances & Fit Guide | Printifique3D</title>
+  <meta name="description" content="Master 3D printing precision. Learn about FDM tolerances, material shrinkage, and how to design perfect snap-fits and assemblies." />
+  <link rel="icon" type="image/png" href="images/p3d.png" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <style>
+    .blog-post-content { padding: 120px 0 60px; background: var(--bg-color); }
+    .post-body { max-width: 850px; margin: 0 auto; padding: 0 20px; line-height: 1.8; color: var(--text-color); }
+    .post-body h1 { font-size: 2.8rem; margin-bottom: 10px; color: #3b82f6; line-height: 1.2; }
+    .post-meta { font-size: 0.9rem; color: #64748b; margin-bottom: 30px; border-bottom: 1px solid #334155; padding-bottom: 10px; }
+    .post-body h2 { margin-top: 40px; margin-bottom: 15px; color: #3b82f6; font-size: 1.8rem; }
+    .post-body p { margin-bottom: 20px; font-size: 1.1rem; opacity: 0.9; }
+    .tolerance-table { width: 100%; border-collapse: collapse; margin: 25px 0; background: rgba(255,255,255,0.02); border-radius: 8px; overflow: hidden; }
+    .tolerance-table th, .tolerance-table td { padding: 15px; border: 1px solid #334155; text-align: left; }
+    .tolerance-table th { background: rgba(59, 130, 246, 0.2); color: #3b82f6; }
+    .comment-section { margin-top: 60px; padding: 30px; background: rgba(255,255,255,0.03); border-radius: 12px; border: 1px solid rgba(255,255,255,0.1); }
+    .comment-form { display: flex; flex-direction: column; gap: 15px; margin-top: 20px; }
+    .comment-form input, .comment-form textarea { padding: 12px; background: rgba(0,0,0,0.2); border: 1px solid #444; color: white; border-radius: 6px; }
+    .btn-submit { background: #3b82f6; color: white; border: none; padding: 12px 25px; border-radius: 6px; cursor: pointer; font-weight: bold; width: fit-content; transition: 0.3s; }
+  </style>
+</head>
+
+<body class="light-theme">
+
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.png" alt="Printifique3D logo" class="logo-img" /></a>
+    </div>
+    <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="quote.html" class="btn-quote">Get Instant Quote</a></li>
+      <li><button id="theme-toggle"><i class="fas fa-moon"></i></button></li>
+    </ul>
+  </nav>
+
+  <main class="blog-post-content">
+    <article class="post-body">
+      <div class="post-meta">Published: January 2026 | 11 Min Read | Precision Engineering</div>
+      <h1>Dimensional Accuracy in FDM: Tolerances, Shrinkage & Fit</h1>
+      
+      <p>In mechanical engineering, a part is only as good as its fit. When it comes to 3D printing, achieving <strong>Dimensional Accuracy</strong> is a challenge because thermoplastic materials expand when heated and shrink as they cool. Understanding these dynamics is the key to creating perfect assemblies.</p>
+
+      
+
+      <h2>What Influences Accuracy?</h2>
+      <p>Several factors play a role in how close your printed part is to your digital CAD model. The most significant is <strong>Thermal Shrinkage</strong>. Materials like ABS shrink more (up to 2%) compared to PLA, which is more dimensionally stable.</p>
+
+      <h2>Designing for Tolerances</h2>
+      <p>If you design a 10mm pin and a 10mm hole, they will not fit together in the real world. You must include a "clearance" or "tolerance" in your design. For FDM, we generally follow these rules:</p>
+
+      <table class="tolerance-table">
+        <thead>
+          <tr>
+            <th>Fit Type</th>
+            <th>Recommended Clearance</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Press Fit</td>
+            <td>0.05mm - 0.1mm</td>
+            <td>Needs force to assemble; stays in place.</td>
+          </tr>
+          <tr>
+            <td>Snap Fit</td>
+            <td>0.15mm - 0.25mm</td>
+            <td>Parts click together with a bit of friction.</td>
+          </tr>
+          <tr>
+            <td>Loose Fit</td>
+            <td>0.3mm +</td>
+            <td>Parts move freely (e.g., hinges or sliders).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      
+
+      <h2>Orientation Matters</h2>
+      <p>Accuracy in the X and Y axes is usually higher than the Z-axis. This is because the Z-axis is determined by layer height. If your part needs a very precise height, consider how you orient it on the build plate.</p>
+
+      <h2>Conclusion</h2>
+      <p>Precision in FDM is a mix of material science and design strategy. By calibrating your printer's flow rate and designing with the right tolerances, you can ensure your 3D printed parts work perfectly first time, every time.</p>
+
+      <section class="comment-section">
+        <h3>Leave a Comment</h3>
+        <form class="comment-form">
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email Address" required />
+          <textarea rows="6" placeholder="Need help with a specific tolerance issue?" required></textarea>
+          <button type="submit" class="btn-submit">Post Comment</button>
+        </form>
+      </section>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col about-col">
+            <img src="images/logo.png" alt="Printifique3D Logo" class="footer-logo">
+            <p class="footer-about-text">
+                A performance-driven 3D printing service helping engineers and creators bring complex designs to life with precision FDM technology.
+            </p>
+          
+        </div>
+
+        <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                <li><a href="refundpolicy.html">Refund & Return</a></li>
+                <li><a href="shippingpolicy.html">Shipping Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-envelope"></i> Email:</p>
+            <a href="mailto:queries@printifique3d.com" class="footer-email">queries@printifique3d.com</a>
+            <p style="margin-top: 15px; opacity: 0.7; font-size: 0.9rem;">Serving clients worldwide</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Printifique3D. All rights reserved.</p>
+    </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

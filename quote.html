@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Instant Quote | Printifique3D</title>
+    <link rel="icon" type="image/png" href="images/p3d.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Iframe container setting */
+        .quote-container-main {
+            padding-top: 80px; /* Navbar ki jagah */
+            min-height: 100vh;
+            background: var(--bg-color);
+        }
+        #seekmake-embed-iq {
+            width: 100%;
+            height: 900px; /* Fixed height taake scroll smoothly chale */
+            border: none;
+        }
+    </style>
+</head>
+<body class="light-theme">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Printifique3D logo" class="logo-img" />
+            </a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="quote.html" class="btn-quote">Get Instant Quote</a></li>
+            <li><button id="theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button></li>
+        </ul>
+    </nav>
+
+    <main class="quote-container-main">
+        <section id="seekmake-quote-container">
+            <iframe
+                sandbox="allow-downloads allow-scripts allow-same-origin allow-forms allow-popups"
+                id="seekmake-embed-iq"
+                src="https://seekmake.com/instant-quote/?isEmbed=true&manufacturer=695f6bbc249aa5f4deafebcb"
+                scrolling="no">
+            </iframe>
+        </section>
+        <script src="https://seekmake.com/assets/public/iq-api-latest.js"></script>
+    </main>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col about-col">
+            <img src="images/logo.png" alt="Printifique3D Logo" class="footer-logo">
+            <p class="footer-about-text">
+                A performance-driven 3D printing service helping engineers and creators bring complex designs to life with precision FDM technology.
+            </p>
+          
+        </div>
+
+        <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                <li><a href="refundpolicy.html">Refund & Return</a></li>
+                <li><a href="shippingpolicy.html">Shipping Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-envelope"></i> Email:</p>
+            <a href="mailto:queries@printifique3d.com" class="footer-email">queries@printifique3d.com</a>
+            <p style="margin-top: 15px; opacity: 0.7; font-size: 0.9rem;">Serving clients worldwide</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Printifique3D. All rights reserved.</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
